@@ -11,7 +11,7 @@ Técnico em Redes em formação no **Senac**, me preparando para o **CCNA** e co
 - 🧪 **[Laboratórios de redes](https://github.com/manicobafabio/network-labs):** labs de redes documentados com topologia, configuração, verificação e troubleshooting, começando por análise de tráfego no Wireshark
 - 🐧 **Linux:** terminal, permissões e administração (NDG Linux Unhatched)
 - 🛡️ **Fundamentos de cibersegurança:** programa Hackers do Bem (MCTI/RNP)
-- 🎮 **[Sete Pedaços](https://github.com/manicobafabio/sete-pedacos):** gincana de redes com 7 desafios em formato de chamado de suporte, feita em HTML, CSS, JavaScript e Google Apps Script · **[Jogar online](https://manicobafabio.github.io/sete-pedacos)**
+- 🎮 **[Sete Pedaços](https://github.com/manicobafabio/sete-pedacos):** gincana de redes com 7 desafios em formato de chamado de suporte, feita em HTML, CSS e JavaScript · **[Jogar online](https://manicobafabio.github.io/sete-pedacos)**
 
 ### 🗺️ Próximos passos
 
@@ -50,4 +50,32 @@ Network Technician student at **Senac**, preparing for the **CCNA** and building
 ### 🔧 What I'm working on
 
 - 📡 **CCNA (Cisco):** Cisco NetAcad path (Introduction to Networks in progress), exam planned for 2027
-- 🧪 **[Network labs](https://github.com/manicobafabio/network-labs):** documented networking labs with topology, configuration,
+- 🧪 **[Network labs](https://github.com/manicobafabio/network-labs):** documented networking labs with topology, configuration, verification and troubleshooting, starting with traffic analysis in Wireshark
+- 🐧 **Linux:** command line, permissions and administration (NDG Linux Unhatched)
+- 🛡️ **Cybersecurity fundamentals:** Hackers do Bem program (MCTI/RNP)
+- 🎮 **[Sete Pedaços](https://github.com/manicobafabio/sete-pedacos):** networking scavenger hunt with 7 challenges framed as IT support tickets, built with HTML, CSS and JavaScript · **[Play online](https://manicobafabio.github.io/sete-pedacos)** (in Portuguese)
+
+### 🗺️ Next steps
+
+- VLAN, routing (OSPF), NAT and ACL labs
+- Windows Server and Active Directory in a lab environment
+- Homelab with firewall, network segmentation and SIEM monitoring (Wazuh)
+- Automation with Bash and Python
+
+### 🧰 Tools
+
+Cisco Packet Tracer · Wireshark · Linux · Git & GitHub · Claude (AI)
+
+### 🤖 How I use AI
+
+I use Claude to support my studies: answering questions, reviewing concepts, planning my routine and improving my lab documentation. I do all the configuration, testing and analysis in my labs myself, and I review everything the AI suggests before using it. Sete Pedaços was built with Claude: I came up with the idea, the rules, the story and the technical content, and the AI wrote the code and the tests.
+
+### 📚 How I study
+
+Every lab becomes documentation on this profile: what was done, how I verified it and what went wrong along the way. What I learn also becomes content on **[Acesso Raiz](https://www.instagram.com/acesso_raiz)**, my networking study profile on Instagram (in Portuguese).
+
+### 📫 Contact
+
+[LinkedIn](https://www.linkedin.com/in/manicobafabio)
+
+</details>
