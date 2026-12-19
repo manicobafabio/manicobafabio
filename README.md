@@ -37,12 +37,11 @@ Cada lab vira documentação neste perfil: o que foi feito, como verifiquei e o 
 [LinkedIn](https://www.linkedin.com/in/manicobafabio)
 </details>
 
----
 
 <details>
 <summary>🇺🇸 English version</summary>
 
-### Hi, my name is Fabio 👋
+# Hi, my name is Fabio 👋
 
 Network Technician student at **Senac**, preparing for the **CCNA** and building a solid infrastructure foundation (networking, Linux and Windows) to work in **information security**, focusing on SOC and security infrastructure.
 
