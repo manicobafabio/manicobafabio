@@ -8,7 +8,7 @@ Técnico em Redes em formação no **Senac**, me preparando para o **CCNA** e co
 - 🧪 **[network-labs](https://github.com/manicobafabio/network-labs):** labs de redes documentados com topologia, configuração, verificação e troubleshooting, começando por análise de tráfego no Wireshark
 - 🐧 **Linux:** terminal, permissões e administração (NDG Linux Unhatched)
 - 🛡️ **Fundamentos de cibersegurança:** programa Hackers do Bem (MCTI/RNP)
-- 🎮 **[Quiz de Redes](https://github.com/manicobafabio/sete-pedacos):** jogo de perguntas sobre redes feito em HTML, CSS e JavaScript, como atividade complementar para o SENAC · **[Jogar online](https://manicobafabio.github.io/sete-pedacos)**
+- 🎮 **[Quiz de Redes](https://github.com/manicobafabio/sete-pedacos):** jogo de perguntas sobre redes feito em HTML, CSS e JavaScript · **[Jogar online](https://manicobafabio.github.io/sete-pedacos)**
 
 ### 🗺️ Próximos passos
 
