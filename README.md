@@ -37,6 +37,7 @@ Cada lab vira documentação neste perfil: o que foi feito, como verifiquei e o 
 [LinkedIn](https://www.linkedin.com/in/manicobafabio)
 </details>
 
+<br>
 
 <details>
 <summary>🇺🇸 English version</summary>
