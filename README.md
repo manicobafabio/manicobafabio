@@ -41,6 +41,8 @@ Every lab becomes documentation on this profile: what was done, how I verified i
 
 </details>
 
+--------------------------------------
+
 Técnico em Redes em formação no **Senac**, me preparando para o **CCNA** e construindo uma base sólida em infraestrutura (redes, Linux e Windows) para atuar com **segurança da informação**, com foco em SOC e infraestrutura de segurança.
 
 ### 🔧 No que estou trabalhando
